@@ -1,6 +1,23 @@
-# claude-harness
+<p align="center">
+  <a href="https://getunblocked.com/?utm_source=github&utm_medium=readme&utm_campaign=claude_harness">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://getunblocked.com/public/unblocked-logo-wordmark-on-dark.svg">
+      <img src="https://getunblocked.com/public/unblocked-logo-wordmark.svg" alt="Unblocked" height="48">
+    </picture>
+    <h3 align="center">claude-harness</h3>
+  </a>
+</p>
 
-A/B comparison harness for Claude Code: runs the same coding task twice — once without [Unblocked](https://getunblocked.com) context (baseline) and once with — then produces structured comparison reports.
+<p align="center">
+  <a href="https://docs.getunblocked.com/?utm_source=github&utm_medium=readme&utm_campaign=claude_harness"><strong>Docs</strong></a> ·
+  <a href="https://docs.getunblocked.com/api-reference?utm_source=github&utm_medium=readme&utm_campaign=claude_harness"><strong>API</strong></a> ·
+  <a href="https://docs.getunblocked.com/changelog?utm_source=github&utm_medium=readme&utm_campaign=claude_harness"><strong>Changelog</strong></a> ·
+  <a href="https://getunblocked.com/?utm_source=github&utm_medium=readme&utm_campaign=claude_harness"><strong>Unblocked</strong></a>
+</p>
+
+---
+
+A/B comparison harness for Claude Code: runs the same coding task twice — once without [Unblocked](https://getunblocked.com/?utm_source=github&utm_medium=readme&utm_campaign=claude_harness) context (baseline) and once with — then produces structured comparison reports.
 
 ## How it works
 
@@ -22,7 +39,7 @@ A/B comparison harness for Claude Code: runs the same coding task twice — once
 
 - [Bun](https://bun.sh) runtime
 - [Claude Code CLI](https://docs.anthropic.com/en/docs/claude-code) (`claude`) installed and authenticated
-- [Unblocked MCP server](https://getunblocked.com) configured in Claude Code (or Unblocked CLI for `--cli` mode)
+- [Unblocked MCP server](https://getunblocked.com/?utm_source=github&utm_medium=readme&utm_campaign=claude_harness) configured in Claude Code (or Unblocked CLI for `--cli` mode)
 
 ## Usage
 
